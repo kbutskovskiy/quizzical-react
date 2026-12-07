@@ -13,4 +13,4 @@ npm run dev
 
 Откройте адрес, который Vite напечатает в терминале. Команда `npm run build` создаёт готовую версию в папке `dist`.
 
-Настройки раунда и ответы находятся в Quizzical.jsx. Функция fetchQuestions в trivia.js запрашивает вопросы у [Open Trivia DB](https://opentdb.com/api_config.php). Для игры нужен интернет. Ключ API не требуется.
+Точка входа — `src/main.jsx`. В `src/components/Quizzical.jsx` хранятся настройки и выбранные ответы. Форму выбора параметров выводит `QuizSetup`, экран с вопросами и результатом — `QuizRound`. Функция `fetchQuestions` в `src/trivia.js` загружает вопросы из [Open Trivia DB](https://opentdb.com/api_config.php). Для игры нужен интернет. Ключ API не требуется.
