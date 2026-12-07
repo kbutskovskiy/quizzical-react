@@ -11,6 +11,6 @@ npm ci
 npm run dev
 ```
 
-Откройте адрес, который Vite напечатает в терминале. Команда `npm run build` создаёт готовую версию в папке `dist`.
+Откройте адрес, который Vite напечатает в терминале. Команда `npm run typecheck` проверяет типы TypeScript. При запуске `npm run build` типы проверяются перед сборкой игры в `dist`.
 
-Точка входа — `src/main.jsx`. В `src/components/Quizzical.jsx` хранятся настройки и выбранные ответы. Форму выбора параметров выводит `QuizSetup`, экран с вопросами и результатом — `QuizRound`. Функция `fetchQuestions` в `src/trivia.js` загружает вопросы из [Open Trivia DB](https://opentdb.com/api_config.php). Для игры нужен интернет. Ключ API не требуется.
+Точка входа — `src/main.tsx`. В `src/components/Quizzical.tsx` хранятся настройки и выбранные ответы. Форму выбора параметров выводит `QuizSetup`, экран с вопросами и результатом — `QuizRound`. Функция `fetchQuestions` в `src/trivia.ts` загружает вопросы из [Open Trivia DB](https://opentdb.com/api_config.php). Для игры нужен интернет. Ключ API не требуется.
